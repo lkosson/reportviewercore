@@ -1,3 +1,7 @@
+# 15.1.34
+ * Added .NET 11 support
+ * Removed .NET 8 and .NET 9 support
+
 # 15.1.33
  * Updated to Microsoft.CodeAnalysis.VisualBasic version 5.0.0
 
